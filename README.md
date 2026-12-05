@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Joaquin Leiva Mardones — Analista Programador, Backend, Software y TI" width="100%" />
+  <img src="./assets/banner.svg" alt="Joaquin Leiva — Analista Programador, Backend, Software y TI" width="100%" />
 </p>
 
 <p align="center">
